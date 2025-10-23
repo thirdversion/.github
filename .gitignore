@@ -1,0 +1,12 @@
+# Node
+web/node_modules/
+web/dist/
+
+# Python
+api/.venv/
+__pycache__/
+*.py[cod]
+
+# General
+.DS_Store
+.env
